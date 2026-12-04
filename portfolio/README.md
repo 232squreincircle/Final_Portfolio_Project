@@ -8,7 +8,16 @@ Edit `portfolio/index.html`. The bracketed text marks writing and link placehold
 | Field of study | Your major or program, one area of focus, and how communication relates to it. |
 | Interests | Two or three sentences about your photography or other relevant interests, with one specific example. The photography blog link already works. |
 | Coursework | For each of the six assignments, provide the real title, a short description, and a file or a shareable link. Include your role when the work was collaborative. |
+| Design notes | Describe a choice you made, the visitor task it supports, and what you noticed when you tested or revised it. Connect it to a concept from Norman if it informed your choice. |
 | Contact | Write an invitation and supply either an HTTPS form endpoint or the email address you want to use so a delivery method can be set up. |
+
+## Work with Bootstrap
+
+The page loads Bootstrap 5.3.9 in the HTML `<head>` and then loads `portfolio.css` for the photography, typography, and color treatment. GitHub Pages can publish these files directly.
+
+- The [grid classes](https://getbootstrap.com/docs/5.3/layout/grid/) set the layout. The Coursework row uses `row-cols-1 row-cols-sm-2 row-cols-lg-3`, so it displays one column on phones, two from 576 pixels, and three from 992 pixels.
+- Each assignment uses a `card` and `card-body`. Both Explore my work links use `btn` with `portfolio-button` for their colors. The contact inputs use `form-control`.
+- For a design choice you can test yourself, compare `row-cols-lg-3` with `row-cols-lg-2` after adding your real project titles. Check which version makes them easier to scan and use that observation in Design Notes if it helped you decide.
 
 ## Add the project links
 

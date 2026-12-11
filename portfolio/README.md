@@ -9,7 +9,7 @@ Edit `portfolio/index.html`. The bracketed text marks writing and link placehold
 | Interests | Two or three sentences about your photography or other relevant interests, with one specific example. The photography blog link already works. |
 | Coursework | Write a short description for each linked assignment. Include your role when the work was collaborative. |
 | Design notes | Describe a choice you made, the visitor task it supports, and what you noticed when you tested or revised it. Connect it to a concept from Norman if it informed your choice. |
-| Contact | Write an invitation and supply either an HTTPS form endpoint or the email address you want to use so a delivery method can be set up. |
+| Contact | The invitation and email address are in place. Edit them in the Contact section if needed. |
 
 ## Work with Bootstrap
 
@@ -23,9 +23,9 @@ The page loads Bootstrap 5.3.9 in the HTML `<head>` and then loads `portfolio.cs
 
 In the matching card, update the link’s `href` to the full share URL. For a local file, put it in `portfolio/work/` and use a path such as `work/proposal.pdf`. Verify Google Drive links in a signed-out browser. Use the respondent link for a Google Form.
 
-## Enable contact delivery
+## Update the contact email
 
-GitHub Pages serves the HTML. For delivery, set the form’s `action` to an HTTPS form endpoint that accepts the `name`, `email`, and `message` fields through POST. Remove `disabled` from the fieldset and replace the setup note with your contact guidance. Send a short test and verify receipt.
+Update both the visible address and the `mailto:` target of the link with ID `contact-address`. The contact form uses that target and opens a draft in the visitor’s email app. Visitors can review and send the message there or use the address directly.
 
 ## Publish and submit
 

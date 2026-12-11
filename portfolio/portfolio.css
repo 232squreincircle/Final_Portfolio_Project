@@ -174,7 +174,7 @@ a { color: inherit; text-underline-offset: 0.23em; }
   color: #f8f8f5;
 }
 
-.contact .edit-note { color: #d3dfe8; }
+#contact-form-note { color: #d3dfe8; }
 
 .contact-fields .form-label {
   margin-bottom: 0.3rem;
@@ -188,11 +188,6 @@ a { color: inherit; text-underline-offset: 0.23em; }
   color: var(--ink);
 }
 
-.contact-fields .form-control:disabled {
-  border-color: #788da1;
-  background: #303c4d;
-}
-
 .contact-form .portfolio-button {
   --bs-btn-color: #232e3d;
   --bs-btn-bg: #e1e9f2;
@@ -200,10 +195,6 @@ a { color: inherit; text-underline-offset: 0.23em; }
   --bs-btn-hover-bg: #fff;
   --bs-btn-active-color: #232e3d;
   --bs-btn-active-bg: #fff;
-  --bs-btn-disabled-color: #e5eef7;
-  --bs-btn-disabled-bg: #415267;
-  --bs-btn-disabled-border-color: transparent;
-  --bs-btn-disabled-opacity: 1;
 }
 
 .site-footer {

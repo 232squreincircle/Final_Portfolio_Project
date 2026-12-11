@@ -103,14 +103,19 @@ a { color: inherit; text-underline-offset: 0.23em; }
 
 .hero-intro { max-width: 34ch; color: var(--muted); }
 
-.hero-media { position: relative; }
+.hero-media {
+  display: grid;
+  place-items: center;
+  padding: 0 var(--gutter) var(--gutter);
+}
 
 .hero-image {
   display: block;
-  width: 100%;
-  height: clamp(14rem, 57vw, 26rem);
-  object-fit: cover;
-  object-position: 55% center;
+  width: min(100%, 36rem);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: var(--ink);
 }
 
 .portfolio-button {
@@ -202,5 +207,5 @@ a { color: inherit; text-underline-offset: 0.23em; }
 
 @media (min-width: 992px) {
   .hero { min-height: clamp(30rem, 46vw, 41rem); }
-  .hero-image { position: absolute; inset: 0; height: 100%; }
+  .hero-media { padding: clamp(1.25rem, 3.4vw, 3rem); }
 }

@@ -101,7 +101,7 @@ a { color: inherit; text-underline-offset: 0.23em; }
   letter-spacing: -0.065em;
 }
 
-.hero .edit-note { max-width: 34ch; }
+.hero-intro { max-width: 34ch; color: var(--muted); }
 
 .hero-media { position: relative; }
 
@@ -146,7 +146,7 @@ a { color: inherit; text-underline-offset: 0.23em; }
   overflow-wrap: anywhere;
 }
 
-.profile .edit-note, .contact h2 + p { margin-top: 1rem; }
+.profile h2 + p, .contact h2 + p { margin-top: 1rem; }
 
 .text-link { color: var(--accent); font-weight: 650; }
 .text-link:hover { text-decoration-thickness: 2px; }

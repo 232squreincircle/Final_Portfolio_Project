@@ -141,11 +141,6 @@ a { color: inherit; text-underline-offset: 0.23em; }
   padding-top: 1.15rem;
 }
 
-.edit-note {
-  color: var(--muted);
-  overflow-wrap: anywhere;
-}
-
 .profile h2 + p, .contact h2 + p { margin-top: 1rem; }
 
 .text-link { color: var(--accent); font-weight: 650; }
@@ -165,9 +160,6 @@ a { color: inherit; text-underline-offset: 0.23em; }
   align-items: flex-start;
   gap: 0.9rem;
 }
-
-.design-notes h2 { font-size: clamp(1.85rem, 3.4vw, 2.85rem); }
-.design-notes p { max-width: 62ch; }
 
 .contact {
   background: #232e3d;

@@ -1,34 +1,17 @@
-# Finishing the final portfolio
+# Final portfolio
 
-Edit `portfolio/index.html`. The bracketed text marks writing and link placeholders. After replacing a prompt with your own copy, remove the `edit-note` class if you want the text to take on the main body color.
+Kevin Liu’s technical writing portfolio uses Bootstrap 5. [View the website](https://232squreincircle.github.io/Final_Portfolio_Project/portfolio/).
 
-| Section | What to add |
-| --- | --- |
-| Hero | Confirm the display name Kevin Liu. Write a one-sentence introduction. The current hero is from your photography blog (`images/digital4.jpg`). To swap it, provide a landscape image and a short description for its alt text. |
-| Field of study | Your major or program, one area of focus, and how communication relates to it. |
-| Interests | Two or three sentences about your photography or other relevant interests, with one specific example. The photography blog link already works. |
-| Coursework | Review the six linked descriptions and refine how you describe your role in collaborative work. |
-| Design notes | Describe a choice you made, the visitor task it supports, and what you noticed when you tested or revised it. Connect it to a concept from Norman if it informed your choice. |
-| Contact | The invitation and email address are in place. Edit them in the Contact section if needed. |
+## Edit the site
 
-## Work with Bootstrap
+Edit `index.html` to update text or links. Use `portfolio.css` for custom styles. Open shared files while signed out to check access.
 
-The page loads Bootstrap 5.3.9 in the HTML `<head>` and then loads `portfolio.css` for the photography, typography, and color treatment. GitHub Pages can publish these files directly.
+The contact form opens a draft in the visitor’s email app. To change the recipient, update the address and its `mailto:` link.
 
-- The [grid classes](https://getbootstrap.com/docs/5.3/layout/grid/) set the layout. The Coursework row uses `row-cols-1 row-cols-sm-2 row-cols-lg-3`, so it displays one column on phones, two from 576 pixels, and three from 992 pixels.
-- Each assignment uses a `card` and `card-body`. Both Explore my work links use `btn` with `portfolio-button` for their colors. The contact inputs use `form-control`.
-- For a design choice you can test yourself, compare `row-cols-lg-3` with `row-cols-lg-2` after adding your real project titles. Check which version makes them easier to scan and use that observation in Design Notes if it helped you decide.
+## Publish
 
-## Update the project links
+Push changes to `main`. GitHub Pages rebuilds the site.
 
-In the matching card, update the link’s `href` to the full share URL. For a local file, put it in `portfolio/work/` and use a path such as `work/proposal.pdf`. Verify Google Drive links in a signed-out browser. Use the respondent link for a Google Form.
+## Submit the reflection
 
-## Update the contact email
-
-Update both the visible address and the `mailto:` target of the link with ID `contact-address`. The contact form uses that target and opens a draft in the visitor’s email app. Visitors can review and send the message there or use the address directly.
-
-## Publish and submit
-
-- GitHub Pages publishes this folder at [the portfolio URL](https://232squreincircle.github.io/Final_Portfolio_Project/portfolio/) from the existing `main` branch.
-- Write 400–500 words in the reflection draft, addressing all five course goals with evidence from your own assignments and revisions. Keep your name at the top and the portfolio URL at the bottom.
-- When the essay is ready to submit, grant editor access to `sjq4@pitt.edu` in Google Docs.
+Write 400 to 500 words in Google Docs. Use the five course goals as headings. Put your name at the top and your portfolio link at the bottom. Give `sjq4@pitt.edu` Editor access.

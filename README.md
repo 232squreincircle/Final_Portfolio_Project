@@ -1,6 +1,6 @@
 # Kevin Liu’s Technical Writing Portfolio
 
-This is my final portfolio for Intro to Technical Writing at the University of Pittsburgh. It presents six projects about how people use technology and how clear writing supports that work.
+This is my final portfolio for Intro to Technical Writing. It presents six projects about how people use technology and how clear writing supports that work.
 
 [View the final portfolio](https://232squreincircle.github.io/Final_Portfolio_Project/portfolio/)
 

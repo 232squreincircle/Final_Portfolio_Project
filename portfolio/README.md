@@ -7,7 +7,7 @@ Edit `portfolio/index.html`. The bracketed text marks writing and link placehold
 | Hero | Confirm the display name Kevin Liu. Write a one-sentence introduction. The current hero is from your photography blog (`images/digital4.jpg`). To swap it, provide a landscape image and a short description for its alt text. |
 | Field of study | Your major or program, one area of focus, and how communication relates to it. |
 | Interests | Two or three sentences about your photography or other relevant interests, with one specific example. The photography blog link already works. |
-| Coursework | Write a short description for each linked assignment. Include your role when the work was collaborative. |
+| Coursework | Review the six linked descriptions and refine how you describe your role in collaborative work. |
 | Design notes | Describe a choice you made, the visitor task it supports, and what you noticed when you tested or revised it. Connect it to a concept from Norman if it informed your choice. |
 | Contact | The invitation and email address are in place. Edit them in the Contact section if needed. |
 
